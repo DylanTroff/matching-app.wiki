@@ -14,4 +14,4 @@ Requirements list:
 - Filters
 - Mensen die app gebruiken
 
-Wireframe:
+Wireframe:![](https://github.com/DylanTroff/matching-app/blob/main/Images/Wireframe_PT.pdf)
