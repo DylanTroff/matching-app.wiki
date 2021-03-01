@@ -13,7 +13,7 @@
 * [My choice](https://github.com/DylanTroff/matching-app/wiki/Concept)
 * [Wireframes](https://github.com/DylanTroff/matching-app/blob/main/Images/Codeplan_foto.pdf)
 
-## Server
+## Research
 * Handlebars research
 
 ## Bronnen
