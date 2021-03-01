@@ -11,7 +11,7 @@
 ## Concept
 * [Job Story's](https://github.com/DylanTroff/matching-app/wiki/Concept)
 * [My choice](https://github.com/DylanTroff/matching-app/wiki/Concept)
-* [Wireframes](https://github.com/DylanTroff/matching-app/wiki/Concept)
+* [Wireframes](https://github.com/DylanTroff/matching-app/blob/main/Images/Codeplan_foto.pdf)
 
 ## Server
 * Handlebars research
