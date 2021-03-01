@@ -2,18 +2,18 @@
 [Introduction](https://github.com/DylanTroff/matching-app/wiki/Introduction)
 
 ## Reading
-[Objects and Arrays](https://github.com/DylanTroff/matching-app/wiki/Samenvattingen-4,-13-en-14)
-[Javascript and the Browser](https://github.com/DylanTroff/matching-app/wiki/Samenvattingen-4,-13-en-14)
-[The document object model](https://github.com/DylanTroff/matching-app/wiki/Samenvattingen-4,-13-en-14)
-[Handling events](https://github.com/DylanTroff/matching-app/wiki/Chapter-15-&-18)
-[HTTP en forms](https://github.com/DylanTroff/matching-app/wiki/Chapter-15-&-18)
+* [Objects and Arrays](https://github.com/DylanTroff/matching-app/wiki/Samenvattingen-4,-13-en-14)
+* [Javascript and the Browser](https://github.com/DylanTroff/matching-app/wiki/Samenvattingen-4,-13-en-14)
+* [The document object model](https://github.com/DylanTroff/matching-app/wiki/Samenvattingen-4,-13-en-14)
+* [Handling events](https://github.com/DylanTroff/matching-app/wiki/Chapter-15-&-18)
+* [HTTP en forms](https://github.com/DylanTroff/matching-app/wiki/Chapter-15-&-18)
 
 ## Concept
-[Job Story's](https://github.com/DylanTroff/matching-app/wiki/Concept)
-[My choice](https://github.com/DylanTroff/matching-app/wiki/Concept)
-[Wireframes](https://github.com/DylanTroff/matching-app/wiki/Concept)
+* [Job Story's](https://github.com/DylanTroff/matching-app/wiki/Concept)
+* [My choice](https://github.com/DylanTroff/matching-app/wiki/Concept)
+* [Wireframes](https://github.com/DylanTroff/matching-app/wiki/Concept)
 
 ## Server
-Handlebars research
+* Handlebars research
 
 ## Bronnen
