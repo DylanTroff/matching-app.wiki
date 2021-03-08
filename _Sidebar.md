@@ -15,5 +15,6 @@
 
 ## Research
 * Handlebars research
+* [Text editor research](https://github.com/DylanTroff/matching-app/wiki/Text-Editor)
 
 ## Bronnen
