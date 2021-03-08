@@ -10,7 +10,7 @@ In deze tijd is het lastig om samen met iemand te sporten. De sportscholen zijn 
 5) Wanneer ik iemand echt heel leuk vind, moet ik dit kunnen aangeven in de app zodat de ander dit ook weet.
 
 # Mijn keuze
-"Wanneer ik in de matching-app zit, wil ik kunnen filteren op favorieten sport zodat ik mensen met dezelfde interesse kan ontmoeten."
+"Wanneer ik in de matching-app zit, wil ik iemand kunnen vinden om samen mee te sporten."
 
 Requirements list:
 - Matching-app
