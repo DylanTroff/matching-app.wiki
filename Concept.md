@@ -1,3 +1,6 @@
+# Concept
+In deze tijd is het lastig om samen met iemand te sporten. De sportscholen zijn dicht en ook de plaatselijke verenigingen zijn niet meer open. Daarom komt de sport-buddy app eraan. Het idee van de app is dat de je snel en makkelijk iemand kan vinden om samen jou favoriete sport te spelen. Je kiest je niveau, leeftijd en natuurlijk welke sport. Vervolgens vind de app de juiste matches voor jou!
+
 # Job story's
 
 1) Wanneer ik in de matching-app zit, wil ik kunnen filteren op favorieten sport zodat ik mensen met dezelfde interesse kan ontmoeten
@@ -12,6 +15,7 @@
 Requirements list:
 - Matching-app
 - Filters
+- Werkend drop-down menu
 - Mensen die app gebruiken
 
 Wireframe:[Wireframes ](https://github.com/DylanTroff/matching-app/blob/main/Images/Wireframe_PT.pdf)
