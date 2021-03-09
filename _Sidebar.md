@@ -19,6 +19,4 @@
 * [Git research](https://github.com/DylanTroff/matching-app/wiki/Git-research)
 
 
-## Bronnen
-
-* [Npm-Nvm meaning](https://stackoverflow.com/questions/32660993/difference-between-npm-and-nvm)
+## [Bronnen](https://github.com/DylanTroff/matching-app/wiki/Bronnen)
