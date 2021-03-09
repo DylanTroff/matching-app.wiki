@@ -21,4 +21,4 @@
 
 ## Bronnen
 
-https://stackoverflow.com/questions/32660993/difference-between-npm-and-nvm
+* [Npm-Nvm meaning](https://stackoverflow.com/questions/32660993/difference-between-npm-and-nvm)
