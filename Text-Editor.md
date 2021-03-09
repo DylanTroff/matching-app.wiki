@@ -4,4 +4,8 @@ Later heb ik toch gekeken naar andere kleur-thema's. Echter heb ik niks verander
 
 Naast de kleur-thema's heb ik verder niet veel veranderd omdat alles mij wel beviel. Wel heb ik *Word Wrap* aangezet. ```CTRL + Z  (*mac* Option + Z)``` Dit zorgt ervoor dat mijn tekst niet uitbeeld springt als mijn window te klein is. Dit was iets wat mij erg irriteerde en ik ben blij met deze aanpassing. 
 
+_## Hier zie je de tekst uit het scherm lopen_
 ![Tekst loopt uit het scherm](https://github.com/DylanTroff/matching-app/blob/main/Images/slechteTekst.jpg)
+
+_## Hier springt de tekst een regel naar onder als het niet meer past_
+![Tekst verspringt](https://github.com/DylanTroff/matching-app/blob/main/Images/goedeTekst.jpg)
