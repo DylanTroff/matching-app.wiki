@@ -1,0 +1,1 @@
+Toen we begonnen met het werken met Git was ik niet zo tevreden. Ik vond het onduidelijk, onoverzichtelijk en veel informatie in één keer. Ik ben daarom onderzoek gaan doen als ik in de problemen kwam en dit laat ik hieronder zien. 
