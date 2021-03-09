@@ -4,4 +4,4 @@ Later heb ik toch gekeken naar andere kleur-thema's. Echter heb ik niks verander
 
 Naast de kleur-thema's heb ik verder niet veel veranderd omdat alles mij wel beviel. Wel heb ik *Word Wrap* aangezet. ```CTRL + Z  (*mac* Option + Z)``` Dit zorgt ervoor dat mijn tekst niet uitbeeld springt als mijn window te klein is. Dit was iets wat mij erg irriteerde en ik ben blij met deze aanpassing. 
 
-# <img src="Images/slechteTekst.png" width="50%" alt="banner">
+# <img src="Images/slechteTekst.jpg" width="50%" alt="banner">
