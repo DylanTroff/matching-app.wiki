@@ -16,5 +16,9 @@
 ## Research
 * Handlebars research
 * [Text editor research](https://github.com/DylanTroff/matching-app/wiki/Text-Editor)
+* [Git research](https://github.com/DylanTroff/matching-app/wiki/Git-research)
+
 
 ## Bronnen
+
+https://stackoverflow.com/questions/32660993/difference-between-npm-and-nvm
