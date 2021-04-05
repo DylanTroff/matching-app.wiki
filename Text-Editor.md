@@ -11,3 +11,13 @@ Naast de kleur-thema's heb ik verder niet veel veranderd omdat alles mij wel bev
 
 ##_Hier springt de tekst een regel naar onder als het niet meer past_
 ![Tekst verspringt](https://github.com/DylanTroff/matching-app/blob/main/Images/goedeTekst.jpg)
+
+## Linterns en Formatters
+Linters helpen je om onnodige code en errors te vinden. Vervolgens geven ze een optie over hoe je dit zou kunnen oplossen. Formatters scannen je code en zetten deze vervolgens netjes neer. Denk aan bijvoorbeeld het inspringen van code en nutteloze spaties. Dit zijn de Literns en Formatters die ik heb getest
+
+### EsLint
+Eslint was de eerste lintern die ik ging proberen. EsLint werkt vrij eenvoudig. Je installeert de package door ```npm i eilint``` in de terminal te typen. Vervolgens voer je een stappenplan uit. Hier geef je aan waar je ESlint voor wilt gebruiken en geef je jouw voorkeuren aan over bijvoorbeeld het gebruik in ' of ". 
+
+Als dit allemaal is ingesteld scant Eslint je code. Vervolgens geeft hij de errors aan die hij vind en geeft hij de optie om deze op te lossen. In mijn geval waren dit meer dan 200 errors waarvan ik wist dat een groot gedeelte mij niet in de weg zat. Ik heb de optie om de errors ook niet gebruikt en heb ESlint gedeinstalleerd omdat ik het niet nodig vond.
+
+Hier een afbeelding van de errors die hij toonde
