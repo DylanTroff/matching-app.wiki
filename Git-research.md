@@ -19,5 +19,6 @@ Git commit -m "hier vul je in wat je pushed"
 ```
 Git push
 ```
-
+Hiermee zet je wat lokaal op je computer stond op GitHub. Dit is erg fijn als je terug wilt naar een oud stuk code omdat de code die je nu gebruikt misschien niet meer werkt. Mocht dit het geval zijn? 
+Gebruik dan ```git pull``` om de oude code op GitHub binnen te halen
 
