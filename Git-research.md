@@ -1,7 +1,11 @@
-Toen we begonnen met het werken met Git was ik niet zo tevreden. Ik vond het onduidelijk, onoverzichtelijk en veel informatie in één keer. Ik ben daarom onderzoek gaan doen als ik in de problemen kwam en dit laat ik hieronder zien. 
+Met Git werken is voor mij compleet nieuwe ervaring. Hier vertel ik hoe werken met git is
 
-Git onderzoeken ging de eerste paar weken samen met de lessen. We kregen te zien waar een Github pagina aan moest voldoen en hiermee gingen wij aan de slag. Zo maakte we een README.md aan, een .gitignore en kozen wij een license voor onze pagina. Dit sprak allemaal wel voor zich. 
+# Version Control
+Snel kwam ik erachter dat version control ontzettend belangrijk. Ik had in mijn code namelijk iets werkend gekregen en ben uit enthousiasme doorgegaan. Door de code die erbij schreef ging de eerder geschreven code kapot. Het werd onoverzichtelijk en ik kon opnieuw beginnen. Daarom zijn de volgende commando's erg van belang
 
-Toen gingen we echt aan de slag met git. Met een CLI gingen wij leren commando's te gebruiken om ons werk m.b.v git online te zetten. Of om het via GitHub te 'pullen' naar onze lokale computer. We leerden eerst hoe wij npm en nvm installeerden. 
+Om een git-repo te clonen:
+```
+Git clone https://github.com/CMD-JOBS/CMD-JOBS
+```
 
-Het installeren van nvm en npm ging erg makkelijk. ```nvm/npm install```. Ik wist alleen niet wat dit precies deed. Dit heb ik online opgezocht. Ik kwam erachter dat nvm (Node Version Magager) er voor zorgde dat je aan de slag kon met Node.js. Npm (Node Package Manager) zorgt er dan voor dat je node javascript packages kan downloaden en hier mee aan de slag kan gaan. Om te zien of het gelukt was met het installeren controleerde wij dit door ```npm --version``` te gebruiken. Dan zie je namelijk welke versie er op jou computer staat. [Bron](https://stackoverflow.com/questions/32660993/difference-between-npm-and-nvm)
+
