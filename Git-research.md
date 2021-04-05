@@ -7,5 +7,17 @@ Om een git-repo te clonen:
 ```
 Git clone https://github.com/CMD-JOBS/CMD-JOBS
 ```
+Nu heb je een repo die online stond gecloned naar je lokale computer. Hier kan je nu in werken.
+Als je wat gemaakt heb, (maakt niet uit hoe groot) stuur dit dan naar GitHub zodat je er altijd nog bij kan.
+Dit doe je met:
+```
+Git add .
+```
+```
+Git commit -m "hier vul je in wat je pushed"
+```
+```
+Git push
+```
 
 
