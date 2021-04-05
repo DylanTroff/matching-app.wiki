@@ -16,7 +16,7 @@
 ## Research
 * Handlebars research
 * [Text editor research](https://github.com/DylanTroff/matching-app/wiki/Text-Editor)
-* [Git research](https://github.com/DylanTroff/matching-app/wiki/Git-research)
+* [Version controll](https://github.com/DylanTroff/matching-app/wiki/Git-research)
 
 
 ## [Bronnen](https://github.com/DylanTroff/matching-app/wiki/Bronnen)
