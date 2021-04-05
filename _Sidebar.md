@@ -14,9 +14,8 @@
 * [Wireframes](https://github.com/DylanTroff/matching-app/blob/main/Images/Codeplan_foto.pdf)
 
 ## Research
-* Handlebars research
 * [Text editor research](https://github.com/DylanTroff/matching-app/wiki/Text-Editor)
-* [Version control](https://github.com/DylanTroff/matching-app/wiki/Git-research)
+* [Git research](https://github.com/DylanTroff/matching-app/wiki/Git-research)
 
 
 ## [Bronnen](https://github.com/DylanTroff/matching-app/wiki/Bronnen)
