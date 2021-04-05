@@ -16,9 +16,16 @@ Naast de kleur-thema's heb ik verder niet veel veranderd omdat alles mij wel bev
 Linters helpen je om onnodige code en errors te vinden. Vervolgens geven ze een optie over hoe je dit zou kunnen oplossen. Formatters scannen je code en zetten deze vervolgens netjes neer. Denk aan bijvoorbeeld het inspringen van code en nutteloze spaties. Dit zijn de Literns en Formatters die ik heb getest
 
 ### EsLint
-Eslint was de eerste lintern die ik ging proberen. EsLint werkt vrij eenvoudig. Je installeert de package door ```npm i eilint``` in de terminal te typen. Vervolgens voer je een stappenplan uit. Hier geef je aan waar je ESlint voor wilt gebruiken en geef je jouw voorkeuren aan over bijvoorbeeld het gebruik in ' of ". 
+Eslint was de eerste lintern die ik ging proberen. EsLint werkt vrij eenvoudig. Je installeert de package door ```npm i eslint``` in de terminal te typen. Vervolgens voer je een stappenplan uit. Hier geef je aan waar je ESlint voor wilt gebruiken en geef je jouw voorkeuren aan over bijvoorbeeld het gebruik in ' of ". 
 
 Als dit allemaal is ingesteld scant Eslint je code. Vervolgens geeft hij de errors aan die hij vind en geeft hij de optie om deze op te lossen. In mijn geval waren dit meer dan 200 errors waarvan ik wist dat een groot gedeelte mij niet in de weg zat. Ik heb de optie om de errors ook niet gebruikt en heb ESlint gedeinstalleerd omdat ik het niet nodig vond.
 
 Hier een afbeelding van de errors die hij toonde:
 ![Errors](https://github.com/DylanTroff/matching-app/blob/main/Images/error_eslint.png)
+
+Ik kwam er na het korte gebruik van Markdownlint al snel achter dat ik gewoon geen fan ben van Linterns en ik heb ik het verdere verloop van mijn project ook geen linterns meer gebruikt
+
+### Prettier
+Prettier is erg makkelijk in gebruik. Ik ben er alleen geen fan van. Hij scant de code en laat deze vervolgens weer goed inspringen. Dit zorgde voor mij alleen maar voor onduidelijkheid...😅 Zeker als je in grootte bestanden aan het werk bent schoont prettier heel veel code tegelijkertijd op. Dit zorgde ervoor dat ik vaak lang moest zoeken naar code. 
+
+Ik heb na prettier geen formatters meer geprobeerd omdat ik voor prettier al wist dat ik hier geen fan van ben. Na het gebruik van prettier werdt dit weer bevestigd.
