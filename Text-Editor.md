@@ -21,4 +21,4 @@ Eslint was de eerste lintern die ik ging proberen. EsLint werkt vrij eenvoudig. 
 Als dit allemaal is ingesteld scant Eslint je code. Vervolgens geeft hij de errors aan die hij vind en geeft hij de optie om deze op te lossen. In mijn geval waren dit meer dan 200 errors waarvan ik wist dat een groot gedeelte mij niet in de weg zat. Ik heb de optie om de errors ook niet gebruikt en heb ESlint gedeinstalleerd omdat ik het niet nodig vond.
 
 Hier een afbeelding van de errors die hij toonde:
-![Errors](https://github.com/DylanTroff/matching-app/blob/main/Images/errors_eslint.png)
+![Errors](https://github.com/DylanTroff/matching-app/blob/main/Images/error_eslint.png)
