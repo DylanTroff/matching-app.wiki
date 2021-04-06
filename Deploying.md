@@ -7,4 +7,4 @@ De eerste keer dat ik de link opende werkte de website. Het probleem ontstond bi
 ![Heroku .env bestanden](https://github.com/DylanTroff/matching-app/blob/main/Images/Screenshot%202021-04-06%20at%2012.05.50.png)
 
 ## H12 error
-Na het invullen van mijn gegevens in Heroku probeerde ik het opnieuw. Nog steeds liep de website vast en hij gaf de volgende foutmelding:
+Na het invullen van mijn gegevens in Heroku probeerde ik het opnieuw. Nog steeds liep de website vast en hij gaf de volgende foutmelding: ![error melding](https://github.com/DylanTroff/matching-app/blob/main/Images/Screenshot%202021-04-06%20at%2012.11.24.png)
