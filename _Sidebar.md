@@ -16,6 +16,7 @@
 ## Research
 * [Text editor research](https://github.com/DylanTroff/matching-app/wiki/Text-Editor)
 * [Git research](https://github.com/DylanTroff/matching-app/wiki/Git-research)
+* [Deployment](https://github.com/DylanTroff/matching-app/wiki/Git-research)
 
 
 ## [Bronnen](https://github.com/DylanTroff/matching-app/wiki/Bronnen)
