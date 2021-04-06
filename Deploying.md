@@ -4,4 +4,4 @@ Om mijn app te deployeer gebruik ik Heroku. Dit werdt door veel medestudenten aa
 ## .Env file
 De eerste keer dat ik de link opende werkte de website. Het probleem ontstond bij het versturen of binnenhalen van informatie uit de database. Dit komt omdat de .env file waar deze informatie instaat niet gelezen wordt door Heroku. Hiervoor kan je bij je app naar instellingen gaan. Hie staat dan een knop die zegt "Reveal config vars". Hier kan je de keys en value's uit de .env file neerzetten.
 
-![Heroku .env bestanden](https://github.com/DylanTroff/matching-app/blob/main/Images/Screenshot%202021-04-06%20at%2012.05.50.png width:'50%')
+![Heroku .env bestanden](https://github.com/DylanTroff/matching-app/blob/main/Images/Screenshot%202021-04-06%20at%2012.05.50.png)
