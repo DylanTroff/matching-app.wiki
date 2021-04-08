@@ -39,3 +39,17 @@ zegNaam.call(dylan)
 Nu krijgt de gebruiker 'Mijn naam is Dylan' te zien
 
 ## Apply
+De apply methode werkt bijna hetzelfde als de call methode. Het verschil is dat we met apply een collection of hele array kunnen meegeven.
+
+```js
+var zegNaam = function(taal1, taal2, taal3) {
+ console.log(‘Ik ken’ + taal1 + ‘ , ’+  taal2 + ‘ en ’+ taal3‘.’);
+};
+var talen = [‘JavaScript’, ‘Ruby’, ‘Python’]
+zegNaam.apply(talen)
+```
+
+Nu krijgt de gebruiker terug 'Ik ken Javascript, Ruby en Python'
+
+### Bronnen
+Cunningham, L. (2020, November 12). Understanding Context in JS - The Startup. Medium. https://medium.com/swlh/understanding-context-in-js-eceb5ef1fa75
