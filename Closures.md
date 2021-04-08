@@ -4,11 +4,32 @@ Bij andere codeer talen is het niet mogelijk om variabelen buiten een functie te
 - variabelen in _outer-functions_
 - Global variabelen
 
+Ook wordt de laatste variabel die in het document staat gebruikt. Ookal staat deze buiten de functie. Te zien in het volgende voorbeeld:
 
+```js
+let myName = ‘Dylan’
+function printName() {
+	console.log(myName)
+}
+myName = ‘Robert’
+printName()
+```
+Je zou nu verwachten dat hij de naam 'Dylan' toont. Dit is echter niet zo. De naam Robert wordt namelijk weergegeven ondanks dat deze buiten de functie staat. Dit is natuurlijk een leuk voorbeeld, maar niet waar closures echt voor worden gebruikt.
 
-
-
-
+Waar closures echt vaak voor worden gebruikt is het gebruiken van een functie binnen een andere functie.
+Hieronder een voorbeeld:
+```js
+function outer() {
+   var b = 10;
+   function inner() {
+        
+         var a = 20; 
+         console.log(a+b);
+    }
+   return inner;
+}
+```
+Hier zie je een functie met de naam outer die de variabelen b heeft en de functie inner terugstuurt. De inner functie beschikt over de variabelen a en kan ook bij de variabelen b. Dit komt omdat de variabelen b in de outer functie staat. Omdat de variabelen inner in de outer functie staat, kan deze bij de variabelen van de outer functie. Zo kan de som (a+b) teruggestuurd worden.
 
 
 
