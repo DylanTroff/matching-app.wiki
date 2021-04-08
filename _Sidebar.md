@@ -13,6 +13,13 @@
 * [My choice](https://github.com/DylanTroff/matching-app/wiki/Concept)
 * [Wireframes](https://github.com/DylanTroff/matching-app/blob/main/Images/Codeplan_foto.pdf)
 
+## Front-end studies
+* [Progressive enhanchement]()
+* [Context]()
+* [Scope]()
+* [Hoisting]()
+* [Closures]()
+
 ## Research
 * [Text editor research](https://github.com/DylanTroff/matching-app/wiki/Text-Editor)
 * [Git research](https://github.com/DylanTroff/matching-app/wiki/Git-research)
