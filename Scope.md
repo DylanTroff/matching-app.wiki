@@ -24,4 +24,5 @@ Hier staat de variabelen dus buiten de functie. Deze kan je vervolgens weer aanr
 
 ### Bronnen
 Davran, S. (2020, February 2). Understanding Local Scope in JavaScript - Level Up Coding. Medium. https://levelup.gitconnected.com/javascript-fundamentals-local-scope-5841690ea6aa
+
 Pavlutin, D. (2020, April 24). A Simple Explanation of Scope in JavaScript. Dmitri Pavlutin Blog. https://dmitripavlutin.com/javascript-scope/
