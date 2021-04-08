@@ -7,7 +7,7 @@
 * [Wireframes](https://github.com/DylanTroff/matching-app/blob/main/Images/Codeplan_foto.pdf)
 
 ## Front-end studies
-* [Progressive enhanchement]()
+* [Progressive enhanchement](https://github.com/DylanTroff/matching-app/wiki/progressive-enhancement)
 * [Context]()
 * [Scope]()
 * [Hoisting]()
