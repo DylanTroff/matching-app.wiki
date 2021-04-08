@@ -22,7 +22,11 @@ De home pagina ziet er zo uit zonder css en javascript. De pagina ziet er niet u
 
 <img src="https://github.com/DylanTroff/matching-app/blob/main/Images/HTML.png" width="30%" alt="banner">
 
-Mocht de gebruiker de css kunnen laden ziet de home pagina er als volgt uit. Er zijn kleuren toegevoegd, afbeeldingen geplaatst en tekst gestyled.
+Mocht de gebruiker de css kunnen laden ziet de home pagina er als volgt uit. Er zijn kleuren toegevoegd, afbeeldingen geplaatst en tekst gestyled. Het menu om de voorkeuren te filteren is weergegeven onder aan de pagina.
 
 <img src="https://github.com/DylanTroff/matching-app/blob/main/Images/cssboven.png" width="30%" alt="banner">
 <img src="https://github.com/DylanTroff/matching-app/blob/main/Images/css%20onder.png" width="30%" alt="banner">
+
+Mocht de gebruiker de javascript kunnen laden verschuift het menu om te filteren achter een knop. Dit omdat dit een secondaire optie is die de gebruiker niet altijd wilt zien. De primaire actie is in dit geval het liken en vinden van sport-buddy's. Dit is de actie waar de gebruiker zich op wilt focussen.
+
+<img src="https://github.com/DylanTroff/matching-app/blob/main/Images/javascript%20werkt.png" width="30%" alt="banner">
