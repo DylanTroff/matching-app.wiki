@@ -19,4 +19,4 @@ Uiteindelijk worden de voorkeuren van de gebruiker zijn browser getoond.
 
 ## Progressive enhancement in mijn project
 De home pagina ziet er zo uit zonder css en javascript. De pagina ziet er niet uit maar de gebruiker kan de velden invullen en gebruiken
-![htmlOnly](https://github.com/DylanTroff/matching-app/blob/main/Images/HTML.png)
+![htmlOnly](https://github.com/DylanTroff/matching-app/blob/main/Images/HTML.png width="50%")
