@@ -1,0 +1,6 @@
+Progressive enhancement is een methode die developers gebruiken op stapsgewijs de beste websites te bouwen. Het wordt gebruikt om websites toegankelijk en bruikbaar te maken voor iedereen. 
+
+Hiermee bedoel ik dat bij het maken van de website er eerst gefocust wordt op het ontwikkelen van een basisversie. Deze versie werkt dan voor alle gebruikers, ook voor de gebruikers met verouderde browsers, slechte internetverbinding of bijvoorbeeld een oud apparaat. Het is voor deze gebruikers namelijk belangrijker dat de website goed werkt dan dat deze er goed uitziet. 
+
+Voor de gebruikers die beschikken over een goede browser, snelle internet verbinding of een beter presterend apparaat zal de gebruikers ervaring verbeterd worden. Hier zal de laag die iedere gebruiker ziet en gebruikt beter weergeven zijn. Zo zal de pagina gestyled zijn en komen er extra functionaliteiten die niet werkte voor de andere gebruikers. Het moet dus niet zo zijn dat gebruikers zonder goede apparatuur of browsers deze functionaliteiten niet kunnen gebruiken. 
+
