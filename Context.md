@@ -20,4 +20,22 @@ dog.talk()
 Door de _punt notatie_ te gebruiken zoals in het onderste stukje code verwijst ```this``` naar alles aan de linkerkant van de punt
 
 ## Call
-Wanneer je een functie wilt aanroepen waarbij je een specifiek object wilt geven om aan ```this``` te verwijzen gebruik je de call methode
+Wanneer je een functie wilt aanroepen waarbij je een specifiek object wilt geven om aan ```this``` te verwijzen gebruik je de call methode.
+
+Hier in de onderstaande code beter te zien.
+```js
+var zegNaam = () ={
+ console.log(‘Mijn naam is ’ + this.naam);
+});
+var dylan = {
+naam: ‘Dylan’, 
+leeftijd: 19
+};
+```
+Wanneer we nu het object _dylan_ willen aanroepen in de sayName function kunnen we dit als argument meegeven met de call methode. Dit ziet er zo uit
+```js
+zegNaam.call(dylan)
+```
+Nu krijgt de gebruiker 'Mijn naam is Dylan' te zien
+
+## Apply
