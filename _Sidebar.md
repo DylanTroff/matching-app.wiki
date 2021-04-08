@@ -9,7 +9,7 @@
 ## Front-end studies
 * [Progressive enhanchement](https://github.com/DylanTroff/matching-app/wiki/progressive-enhancement)
 * [Context](https://github.com/DylanTroff/matching-app/wiki/Context)
-* [Scope]()
+* [Scope](https://github.com/DylanTroff/matching-app/wiki/Scope)
 * [Hoisting]()
 * [Closures]()
 
