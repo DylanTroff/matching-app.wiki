@@ -2,12 +2,12 @@
 Context werkt samen met objecten. Als er veel gewerkt wordt met javascript is het begrijpen van het ```this``` sleutelwoord er handig. Wanneer dit woord gebruikt wordt verwijst dat naar een object waarbij een functie hoort. 
 
 Zo ziet dit eruit in gebruik
-```
+```js
 function show() { 
 console.log(this);
 show();
 ```
-```
+```js
 let dog = {
  sound: ‘woof’
  talk: function() {
