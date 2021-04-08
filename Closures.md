@@ -1,4 +1,6 @@
-Bij andere codeer talen is het niet mogelijk om variabelen buiten een functie te gebruiken binnen een functie. Hier heeft Javascript echter een oplossing voor gevonden in de vorm van _Closures_. Closure zorgt ervoor dat een _inner-function_ toegang heeft tot een _outer-function_ variables. Het kan dan bij: - variabelen in de eigen scope, 
+Bij andere codeer talen is het niet mogelijk om variabelen buiten een functie te gebruiken binnen een functie. Hier heeft Javascript echter een oplossing voor gevonden in de vorm van _Closures_. Closure zorgt ervoor dat een _inner-function_ toegang heeft tot een _outer-function_ variables. Het kan dan bij: 
+
+- variabelen in de eigen scope, 
 - variabelen in _outer-functions_
 - Global variabelen
 
