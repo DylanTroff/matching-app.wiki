@@ -4,3 +4,17 @@ Hiermee bedoel ik dat bij het maken van de website er eerst gefocust wordt op he
 
 Voor de gebruikers die beschikken over een goede browser, snelle internet verbinding of een beter presterend apparaat zal de gebruikers ervaring verbeterd worden. Hier zal de laag die iedere gebruiker ziet en gebruikt beter weergeven zijn. Zo zal de pagina gestyled zijn en komen er extra functionaliteiten die niet werkte voor de andere gebruikers. Het moet dus niet zo zijn dat gebruikers zonder goede apparatuur of browsers deze functionaliteiten niet kunnen gebruiken. 
 
+## De drie stappen bij Progressive enhancement 
+
+### HTML
+Met HTMl wordt de basis-skeleton van de website neergelegd. Dus de navigatie, footer en elementen als invulvelden, knoppen etc. Alles om de website te laten functioneren
+
+### CSS
+Met CSS (Cascading Style Sheets) worden de HTML elementen gestyled. Dit zorgt voor een betere visualisatie
+
+### Javascript 
+Met javascript wordt de gebruikers ervaring verbeterd. Hiermee kan je bijvoorbeeld mogelijke secondaire opties verschuilen achter een dropdown menu. Zodat de gebruiker niet alle opties in 1x op zich af krijgt
+
+Uiteindelijk worden de voorkeuren van de gebruiker zijn browser getoond. 
+
+## Progressive enhancement in mijn project
