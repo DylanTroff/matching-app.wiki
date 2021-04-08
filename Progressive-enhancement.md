@@ -21,3 +21,8 @@ Uiteindelijk worden de voorkeuren van de gebruiker zijn browser getoond.
 De home pagina ziet er zo uit zonder css en javascript. De pagina ziet er niet uit maar de gebruiker kan de velden invullen en gebruiken
 
 <img src="https://github.com/DylanTroff/matching-app/blob/main/Images/HTML.png" width="30%" alt="banner">
+
+Mocht de gebruiker de css kunnen laden ziet de home pagina er als volgt uit. Er zijn kleuren toegevoegd, afbeeldingen geplaatst en tekst gestyled.
+
+<img src="https://github.com/DylanTroff/matching-app/blob/main/Images/cssboven.png" width="30%" alt="banner">
+<img src="https://github.com/DylanTroff/matching-app/blob/main/Images/css%20onder.png" width="30%" alt="banner">
